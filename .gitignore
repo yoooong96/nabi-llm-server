@@ -1,0 +1,41 @@
+# API 키
+.env
+
+# 파이썬 캐시
+__pycache__/
+*.pyc
+
+# 가상 환경
+venv/
+.venv/
+
+# AI 사용량 통계 기록 (실행할 때마다 쌓임)
+ai_usage.jsonl
+
+# Environment variables
+.env.*
+!.env.example
+
+# Python
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Private test data
+svc_nabi/test_files/
+
+# Temporary files
+*.tmp

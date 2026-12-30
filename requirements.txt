@@ -1,0 +1,10 @@
+fastapi==0.165.0
+uvicorn==0.40.0
+python-dotenv==1.2.1
+anthropic==2.14.0
+tenacity==9.1.4
+python-multipart==0.0.32
+json-repair==0.64.10
+pydantic==2.13.4
+pypdf==7.4.2
+Pillow==12.3.0
